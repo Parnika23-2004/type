@@ -1,0 +1,55 @@
+/* Midnight Purple Theme for Typing Test */
+.stApp {
+    background-color: #1c0033;
+    color: #ffffff;
+    font-family: 'Courier New', monospace;
+}
+.title {
+    color: #ff66cc;
+    font-size: 2.5em;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 2px 2px #330066;
+}
+.sentence-box {
+    background-color: #330066;
+    border-left: 5px solid #ff66cc;
+    padding: 20px;
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #ff66cc;
+    animation: glow 2s infinite alternate;
+}
+@keyframes glow {
+    from { box-shadow: 0 0 15px #ff66cc; }
+    to { box-shadow: 0 0 25px #ff33ff; }
+}
+.result {
+    background-color: #4b0082;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+    color: #ffccff;
+    box-shadow: 0 0 10px #ff66cc;
+}
+.stButton>button {
+    background-color: #ff66cc;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+.stButton>button:hover {
+    background-color: #ff33ff;
+    transform: scale(1.05);
+}
+input[type="text"] {
+    background-color: #330066;
+    color: #ffffff;
+    border: 2px solid #ff66cc;
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 1em;
+}
